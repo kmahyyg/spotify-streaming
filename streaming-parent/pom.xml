@@ -53,12 +53,12 @@
       <dependency>
         <artifactId>guava</artifactId>
         <groupId>com.google.guava</groupId>
-        <version>28.2-jre</version>
+        <version>32.0.0-jre</version>
       </dependency>
       <dependency>
         <artifactId>logback-classic</artifactId>
         <groupId>ch.qos.logback</groupId>
-        <version>1.2.3</version>
+        <version>1.2.13</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
